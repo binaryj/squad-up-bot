@@ -1,0 +1,22 @@
+{
+    "name": "squad-up-bot",
+    "version": "0.0.1",
+    "private": true,
+    "type": "module",
+    "description": "Discord gateway companion bot for Squad Up — caches voice channel occupants and exposes them to the Cloudflare Worker.",
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsx watch --env-file=.env src/index.ts",
+        "start": "node --env-file=.env dist/index.js"
+    },
+    "dependencies": {
+        "@hono/node-server": "^1.13.7",
+        "discord.js": "^14.16.3",
+        "hono": "^4.6.10"
+    },
+    "devDependencies": {
+        "@types/node": "^22.9.0",
+        "tsx": "^4.19.2",
+        "typescript": "^5.6.3"
+    }
+}
